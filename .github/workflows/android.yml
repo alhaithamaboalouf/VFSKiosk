@@ -10,10 +10,10 @@ jobs:
   build:
 defaults:
   run:
-    workin-directory:vfs-global-kiosk-android-apk-project   shell: 
+    workin-directory: vfs-global-kiosk-android-apk-project   shell: 
 runs-on: ubuntu-latest
 
-    steps:
+steps:
     - uses: actions/checkout@v4
     - name: set up JDK 11
       uses: actions/setup-java@v4
