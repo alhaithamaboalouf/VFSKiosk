@@ -10,8 +10,8 @@ jobs:
   build:
 defaults:
   run:
-    workin-directory:vfs-global-kiosk-android-apk-project
-    runs-on: ubuntu-latest
+    workin-directory:vfs-global-kiosk-android-apk-project   shell: 
+runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v4
