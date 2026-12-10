@@ -7,11 +7,8 @@ on:
     branches: [ "main" ]
 
 jobs:
-  build:
-defaults:
-  run:
-    working-directory: vfs-global-kiosk-android-apk-project    
- runs-on: ubuntu-latest
+  build:   
+     runs-on: ubuntu-latest
 
  steps:
     - uses: actions/checkout@v4
